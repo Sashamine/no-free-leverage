@@ -1,0 +1,153 @@
+era mean per-step drift: b +0.00077 (4.8%/qtr) ; C +0.00046 (2.9%/qtr) ; Q +0.00087 (5.5%/qtr) ; lambda-settle +0.00006
+IV proxies: BTC DVOL era mean 56% ; MSTR model-implied era mean 95% (ratio 1.70)
+MSTR 1x: mean +0.133 U +0.272 L +0.139 ES +0.493 W -0.663 j1_50 +0.973 j1_75 +1.268 j1_100 +1.609 btc50 +1.149 btc25 +0.761 j3a -0.379 j3b -0.585 j3btc -0.392 j4 +0.529 ord +0.145 beat +0.000
+
+=== 1. CONVENTIONAL LEVERAGED MSTR (fixed liability, daily marks, default = equity<=0 -> -100%) ===
+     k |    mean      U      L   ES20   worst  minEq  dflt% |   M>=50   M>=75  M>=100 | M-25-50   M<-50 | ord0-25 barbell |  beat
+  1.00 |  +0.133  0.272  0.139  0.493  -0.663  0.292   0.0% |  +0.973  +1.268  +1.609 |  -0.379  -0.585 |  +0.145  +0.529 |    0%
+  1.25 |  +0.166  0.340  0.174  0.617  -0.828  0.115   0.0% |  +1.216  +1.585  +2.011 |  -0.474  -0.731 |  +0.182  +0.661 |   55%
+  1.50 |  +0.197  0.408  0.211  0.748  -1.000 -0.062   1.7% |  +1.459  +1.902  +2.413 |  -0.571  -0.892 |  +0.218  +0.787 |   55%
+  1.75 |  +0.227  0.476  0.250  0.888  -1.000 -0.239   8.8% |  +1.702  +2.219  +2.815 |  -0.703  -0.985 |  +0.254  +0.910 |   55%
+  2.00 |  +0.268  0.544  0.276  0.959  -1.000 -0.416  14.4% |  +1.945  +2.536  +3.217 |  -0.795  -1.000 |  +0.291  +1.086 |   55%
+  2.25 |  +0.308  0.610  0.303  0.997  -1.000 -0.593  19.1% |  +2.189  +2.852  +3.619 |  -0.854  -1.000 |  +0.266  +1.289 |   54%
+  2.50 |  +0.350  0.676  0.326  1.000  -1.000 -0.770  23.0% |  +2.432  +3.169  +4.022 |  -0.910  -1.000 |  +0.273  +1.494 |   53%
+  3.00 |  +0.427  0.803  0.376  1.000  -1.000 -1.124  30.6% |  +2.918  +3.803  +4.826 |  -0.981  -1.000 |  +0.293  +1.931 |   52%
+ conventional first default at k = 1.413 (MSTR min intra-window equity 0.292)
+
+ --- daily-reset leveraged MSTR (ETF-style, labelled secondary control) ---
+  1.5x reset | mean +0.200 U 0.405 L 0.206 ES 0.671 worst -0.843 minEq 0.129 | M>=50 +1.581 M>=100 +2.849 | M-25-50 -0.546 M<-50 -0.763 | ord +0.137 | beat 42%
+  2.0x reset | mean +0.266 U 0.537 L 0.271 ES 0.802 worst -0.940 minEq 0.047 | M>=50 +2.244 M>=100 +4.371 | M-25-50 -0.685 M<-50 -0.877 | ord +0.081 | beat 39%
+  2.5x reset | mean +0.331 U 0.667 L 0.335 ES 0.891 worst -0.983 minEq 0.013 | M>=50 +2.929 M>=100 +6.097 | M-25-50 -0.792 M<-50 -0.943 | ord -0.010 | beat 34%
+  3.0x reset | mean +0.389 U 0.790 L 0.400 ES 0.946 worst -0.997 minEq 0.002 | M>=50 +3.586 M>=100 +7.878 | M-25-50 -0.869 M<-50 -0.978 | ord -0.124 | beat 30%
+era mean per-step drift: b +0.00077 (4.8%/qtr) ; C +0.00046 (2.9%/qtr) ; Q +0.00087 (5.5%/qtr) ; lambda-settle +0.00006
+IV proxies: BTC DVOL era mean 56% ; MSTR model-implied era mean 95% (ratio 1.70)
+era mean per-step drift: b +0.00077 (4.8%/qtr) ; C +0.00046 (2.9%/qtr) ; Q +0.00087 (5.5%/qtr) ; lambda-settle +0.00006
+IV proxies: BTC DVOL era mean 56% ; MSTR model-implied era mean 95% (ratio 1.70)
+era mean per-step drift: b +0.00077 (4.8%/qtr) ; C +0.00046 (2.9%/qtr) ; Q +0.00087 (5.5%/qtr) ; lambda-settle +0.00006
+IV proxies: BTC DVOL era mean 56% ; MSTR model-implied era mean 95% (ratio 1.70)
+era mean per-step drift: b +0.00077 (4.8%/qtr) ; C +0.00046 (2.9%/qtr) ; Q +0.00087 (5.5%/qtr) ; lambda-settle +0.00006
+IV proxies: BTC DVOL era mean 56% ; MSTR model-implied era mean 95% (ratio 1.70)
+era mean per-step drift: b +0.00077 (4.8%/qtr) ; C +0.00046 (2.9%/qtr) ; Q +0.00087 (5.5%/qtr) ; lambda-settle +0.00006
+IV proxies: BTC DVOL era mean 56% ; MSTR model-implied era mean 95% (ratio 1.70)
+era mean per-step drift: b +0.00077 (4.8%/qtr) ; C +0.00046 (2.9%/qtr) ; Q +0.00087 (5.5%/qtr) ; lambda-settle +0.00006
+IV proxies: BTC DVOL era mean 56% ; MSTR model-implied era mean 95% (ratio 1.70)
+era mean per-step drift: b +0.00077 (4.8%/qtr) ; C +0.00046 (2.9%/qtr) ; Q +0.00087 (5.5%/qtr) ; lambda-settle +0.00006
+IV proxies: BTC DVOL era mean 56% ; MSTR model-implied era mean 95% (ratio 1.70)
+era mean per-step drift: b +0.00077 (4.8%/qtr) ; C +0.00046 (2.9%/qtr) ; Q +0.00087 (5.5%/qtr) ; lambda-settle +0.00006
+IV proxies: BTC DVOL era mean 56% ; MSTR model-implied era mean 95% (ratio 1.70)
+era mean per-step drift: b +0.00077 (4.8%/qtr) ; C +0.00046 (2.9%/qtr) ; Q +0.00087 (5.5%/qtr) ; lambda-settle +0.00006
+IV proxies: BTC DVOL era mean 56% ; MSTR model-implied era mean 95% (ratio 1.70)
+era mean per-step drift: b +0.00077 (4.8%/qtr) ; C +0.00046 (2.9%/qtr) ; Q +0.00087 (5.5%/qtr) ; lambda-settle +0.00006
+IV proxies: BTC DVOL era mean 56% ; MSTR model-implied era mean 95% (ratio 1.70)
+era mean per-step drift: b +0.00077 (4.8%/qtr) ; C +0.00046 (2.9%/qtr) ; Q +0.00087 (5.5%/qtr) ; lambda-settle +0.00006
+IV proxies: BTC DVOL era mean 56% ; MSTR model-implied era mean 95% (ratio 1.70)
+era mean per-step drift: b +0.00077 (4.8%/qtr) ; C +0.00046 (2.9%/qtr) ; Q +0.00087 (5.5%/qtr) ; lambda-settle +0.00006
+IV proxies: BTC DVOL era mean 56% ; MSTR model-implied era mean 95% (ratio 1.70)
+era mean per-step drift: b +0.00077 (4.8%/qtr) ; C +0.00046 (2.9%/qtr) ; Q +0.00087 (5.5%/qtr) ; lambda-settle +0.00006
+IV proxies: BTC DVOL era mean 56% ; MSTR model-implied era mean 95% (ratio 1.70)
+era mean per-step drift: b +0.00077 (4.8%/qtr) ; C +0.00046 (2.9%/qtr) ; Q +0.00087 (5.5%/qtr) ; lambda-settle +0.00006
+IV proxies: BTC DVOL era mean 56% ; MSTR model-implied era mean 95% (ratio 1.70)
+era mean per-step drift: b +0.00077 (4.8%/qtr) ; C +0.00046 (2.9%/qtr) ; Q +0.00087 (5.5%/qtr) ; lambda-settle +0.00006
+IV proxies: BTC DVOL era mean 56% ; MSTR model-implied era mean 95% (ratio 1.70)
+era mean per-step drift: b +0.00077 (4.8%/qtr) ; C +0.00046 (2.9%/qtr) ; Q +0.00087 (5.5%/qtr) ; lambda-settle +0.00006
+IV proxies: BTC DVOL era mean 56% ; MSTR model-implied era mean 95% (ratio 1.70)
+era mean per-step drift: b +0.00077 (4.8%/qtr) ; C +0.00046 (2.9%/qtr) ; Q +0.00087 (5.5%/qtr) ; lambda-settle +0.00006
+IV proxies: BTC DVOL era mean 56% ; MSTR model-implied era mean 95% (ratio 1.70)
+era mean per-step drift: b +0.00077 (4.8%/qtr) ; C +0.00046 (2.9%/qtr) ; Q +0.00087 (5.5%/qtr) ; lambda-settle +0.00006
+IV proxies: BTC DVOL era mean 56% ; MSTR model-implied era mean 95% (ratio 1.70)
+era mean per-step drift: b +0.00077 (4.8%/qtr) ; C +0.00046 (2.9%/qtr) ; Q +0.00087 (5.5%/qtr) ; lambda-settle +0.00006
+IV proxies: BTC DVOL era mean 56% ; MSTR model-implied era mean 95% (ratio 1.70)
+era mean per-step drift: b +0.00077 (4.8%/qtr) ; C +0.00046 (2.9%/qtr) ; Q +0.00087 (5.5%/qtr) ; lambda-settle +0.00006
+IV proxies: BTC DVOL era mean 56% ; MSTR model-implied era mean 95% (ratio 1.70)
+era mean per-step drift: b +0.00077 (4.8%/qtr) ; C +0.00046 (2.9%/qtr) ; Q +0.00087 (5.5%/qtr) ; lambda-settle +0.00006
+IV proxies: BTC DVOL era mean 56% ; MSTR model-implied era mean 95% (ratio 1.70)
+era mean per-step drift: b +0.00077 (4.8%/qtr) ; C +0.00046 (2.9%/qtr) ; Q +0.00087 (5.5%/qtr) ; lambda-settle +0.00006
+IV proxies: BTC DVOL era mean 56% ; MSTR model-implied era mean 95% (ratio 1.70)
+era mean per-step drift: b +0.00077 (4.8%/qtr) ; C +0.00046 (2.9%/qtr) ; Q +0.00087 (5.5%/qtr) ; lambda-settle +0.00006
+IV proxies: BTC DVOL era mean 56% ; MSTR model-implied era mean 95% (ratio 1.70)
+era mean per-step drift: b +0.00077 (4.8%/qtr) ; C +0.00046 (2.9%/qtr) ; Q +0.00087 (5.5%/qtr) ; lambda-settle +0.00006
+IV proxies: BTC DVOL era mean 56% ; MSTR model-implied era mean 95% (ratio 1.70)
+era mean per-step drift: b +0.00077 (4.8%/qtr) ; C +0.00046 (2.9%/qtr) ; Q +0.00087 (5.5%/qtr) ; lambda-settle +0.00006
+IV proxies: BTC DVOL era mean 56% ; MSTR model-implied era mean 95% (ratio 1.70)
+era mean per-step drift: b +0.00077 (4.8%/qtr) ; C +0.00046 (2.9%/qtr) ; Q +0.00087 (5.5%/qtr) ; lambda-settle +0.00006
+IV proxies: BTC DVOL era mean 56% ; MSTR model-implied era mean 95% (ratio 1.70)
+era mean per-step drift: b +0.00077 (4.8%/qtr) ; C +0.00046 (2.9%/qtr) ; Q +0.00087 (5.5%/qtr) ; lambda-settle +0.00006
+IV proxies: BTC DVOL era mean 56% ; MSTR model-implied era mean 95% (ratio 1.70)
+era mean per-step drift: b +0.00077 (4.8%/qtr) ; C +0.00046 (2.9%/qtr) ; Q +0.00087 (5.5%/qtr) ; lambda-settle +0.00006
+IV proxies: BTC DVOL era mean 56% ; MSTR model-implied era mean 95% (ratio 1.70)
+
+resolved shapes 2520 (3s)
+resolved (shape,scale) rows 27720
+
+=== 3/4. EQUAL-CATASTROPHE MATCHED PAIRS: conventional max-k vs best resolved per job ===
+
+[worst>=-70%] conventional max k = 1.05: mean +0.139 U 0.286 L 0.146 ES 0.518 worst -0.696 minEq 0.257 dflt 0.0% | M>=50 +1.021 M>=100 +1.689 BTC>=50 +1.206 | M-25..-50 -0.398 M<-50 -0.614 | ord +0.153 barbell +0.555 | resolved candidates 426
+   J1 rally M>=50 best resolved: (m 0.9 a 0.0 b -0.3 r 0.4) x1.25 -> MSTR 1.12 mNAV -0.38 res 0.50 borrowed 0.74 | metric +1.016 vs conv +1.021 (-0.006) | mean +0.144 U 0.276 L 0.132 ES 0.467 worst -0.698 minEq 0.287 dflt 0.0% | M>=50 +1.016 M>=100 +1.689 BTC>=50 +1.258 M-25..-50 -0.344 M<-50 -0.558 ord +0.122 barbell +0.605 beat 55%
+   J1 M>=100      best resolved: (m 0.9 a 0.0 b -0.3 r 0.2) x1.25 -> MSTR 1.12 mNAV -0.38 res 0.25 borrowed 0.49 | metric +1.689 vs conv +1.689 (-0.000) | mean +0.144 U 0.276 L 0.132 ES 0.466 worst -0.698 minEq 0.287 dflt 0.0% | M>=50 +1.015 M>=100 +1.689 BTC>=50 +1.258 M-25..-50 -0.344 M<-50 -0.558 ord +0.122 barbell +0.605 beat 55%
+   J2 BTC>=50     best resolved: (m 0.9 a 0.0 b -0.3 r 0.2) x1.25 -> MSTR 1.12 mNAV -0.38 res 0.25 borrowed 0.49 | metric +1.258 vs conv +1.206 (+0.052) | mean +0.144 U 0.276 L 0.132 ES 0.466 worst -0.698 minEq 0.287 dflt 0.0% | M>=50 +1.015 M>=100 +1.689 BTC>=50 +1.258 M-25..-50 -0.344 M<-50 -0.558 ord +0.122 barbell +0.605 beat 55%
+   J3 M-25..-50   best resolved: (m 0.8 a 0.0 b -1.1 r 0.4) x1.00 -> MSTR 0.80 mNAV -1.10 res 0.40 borrowed 0.54 | metric -0.060 vs conv -0.398 (+0.338) | mean +0.090 U 0.170 L 0.080 ES 0.292 worst -0.676 minEq 0.318 dflt 0.0% | M>=50 +0.528 M>=100 +0.889 BTC>=50 +0.797 M-25..-50 -0.060 M<-50 -0.175 ord -0.000 barbell +0.432 beat 43%
+   J3 M<-50       best resolved: (m 0.8 a 0.0 b -1.1 r 0.4) x1.00 -> MSTR 0.80 mNAV -1.10 res 0.40 borrowed 0.54 | metric -0.175 vs conv -0.614 (+0.440) | mean +0.090 U 0.170 L 0.080 ES 0.292 worst -0.676 minEq 0.318 dflt 0.0% | M>=50 +0.528 M>=100 +0.889 BTC>=50 +0.797 M-25..-50 -0.060 M<-50 -0.175 ord -0.000 barbell +0.432 beat 43%
+   J4 barbell     best resolved: (m 0.9 a 0.0 b -0.8 r 0.8) x1.25 -> MSTR 1.12 mNAV -1.00 res 1.00 borrowed 1.44 | metric +0.621 vs conv +0.555 (+0.065) | mean +0.135 U 0.243 L 0.108 ES 0.377 worst -0.677 minEq 0.279 dflt 0.0% | M>=50 +0.885 M>=100 +1.487 BTC>=50 +1.201 M-25..-50 -0.206 M<-50 -0.391 ord +0.053 barbell +0.621 beat 51%
+   mean           best resolved: (m 0.9 a 0.0 b -0.3 r 0.2) x1.25 -> MSTR 1.12 mNAV -0.38 res 0.25 borrowed 0.49 | metric +0.144 vs conv +0.139 (+0.005) | mean +0.144 U 0.276 L 0.132 ES 0.466 worst -0.698 minEq 0.287 dflt 0.0% | M>=50 +1.015 M>=100 +1.689 BTC>=50 +1.258 M-25..-50 -0.344 M<-50 -0.558 ord +0.122 barbell +0.605 beat 55%
+   U              best resolved: (m 0.9 a 0.0 b -0.3 r 0.2) x1.25 -> MSTR 1.12 mNAV -0.38 res 0.25 borrowed 0.49 | metric +0.276 vs conv +0.286 (-0.009) | mean +0.144 U 0.276 L 0.132 ES 0.466 worst -0.698 minEq 0.287 dflt 0.0% | M>=50 +1.015 M>=100 +1.689 BTC>=50 +1.258 M-25..-50 -0.344 M<-50 -0.558 ord +0.122 barbell +0.605 beat 55%
+
+[worst>=-80%] conventional max k = 1.20: mean +0.159 U 0.326 L 0.167 ES 0.592 worst -0.795 minEq 0.150 dflt 0.0% | M>=50 +1.167 M>=100 +1.930 BTC>=50 +1.378 | M-25..-50 -0.455 M<-50 -0.702 | ord +0.175 barbell +0.635 | resolved candidates 897
+   J1 rally M>=50 best resolved: (m 1.0 a 0.0 b -0.2 r 0.2) x1.25 -> MSTR 1.25 mNAV -0.25 res 0.25 borrowed 0.58 | metric +1.163 vs conv +1.167 (-0.004) | mean +0.162 U 0.320 L 0.157 ES 0.555 worst -0.797 minEq 0.193 dflt 0.0% | M>=50 +1.163 M>=100 +1.930 BTC>=50 +1.413 M-25..-50 -0.419 M<-50 -0.664 ord +0.154 barbell +0.668 beat 51%
+   J1 M>=100      best resolved: (m 1.0 a 0.0 b -0.2 r 0.1) x1.25 -> MSTR 1.25 mNAV -0.25 res 0.12 borrowed 0.45 | metric +1.932 vs conv +1.930 (+0.001) | mean +0.163 U 0.320 L 0.157 ES 0.555 worst -0.797 minEq 0.193 dflt 0.0% | M>=50 +1.163 M>=100 +1.932 BTC>=50 +1.414 M-25..-50 -0.419 M<-50 -0.664 ord +0.154 barbell +0.667 beat 51%
+   J2 BTC>=50     best resolved: (m 1.3 a 0.0 b -0.5 r 0.4) x1.00 -> MSTR 1.30 mNAV -0.50 res 0.40 borrowed 0.86 | metric +1.448 vs conv +1.378 (+0.069) | mean +0.166 U 0.314 L 0.149 ES 0.525 worst -0.799 minEq 0.181 dflt 0.0% | M>=50 +1.160 M>=100 +1.930 BTC>=50 +1.448 M-25..-50 -0.382 M<-50 -0.627 ord +0.134 barbell +0.700 beat 55%
+   J3 M-25..-50   best resolved: (m 0.8 a 0.0 b -1.3 r 0.6) x1.00 -> MSTR 0.80 mNAV -1.30 res 0.60 borrowed 0.81 | metric -0.016 vs conv -0.455 (+0.439) | mean +0.089 U 0.178 L 0.089 ES 0.327 worst -0.788 minEq 0.205 dflt 0.0% | M>=50 +0.501 M>=100 +0.868 BTC>=50 +0.800 M-25..-50 -0.016 M<-50 -0.121 ord -0.025 barbell +0.452 beat 43%
+   J3 M<-50       best resolved: (m 0.8 a 0.0 b -1.3 r 0.6) x1.00 -> MSTR 0.80 mNAV -1.30 res 0.60 borrowed 0.81 | metric -0.121 vs conv -0.702 (+0.581) | mean +0.089 U 0.178 L 0.089 ES 0.327 worst -0.788 minEq 0.205 dflt 0.0% | M>=50 +0.501 M>=100 +0.868 BTC>=50 +0.800 M-25..-50 -0.016 M<-50 -0.121 ord -0.025 barbell +0.452 beat 43%
+   J4 barbell     best resolved: (m 1.3 a 0.0 b -1.2 r 1.0) x1.00 -> MSTR 1.30 mNAV -1.20 res 1.00 borrowed 1.67 | metric +0.718 vs conv +0.635 (+0.084) | mean +0.156 U 0.280 L 0.124 ES 0.433 worst -0.793 minEq 0.152 dflt 0.0% | M>=50 +1.013 M>=100 +1.704 BTC>=50 +1.384 M-25..-50 -0.228 M<-50 -0.440 ord +0.056 barbell +0.718 beat 53%
+   mean           best resolved: (m 1.3 a 0.0 b -0.5 r 0.4) x1.00 -> MSTR 1.30 mNAV -0.50 res 0.40 borrowed 0.86 | metric +0.166 vs conv +0.159 (+0.006) | mean +0.166 U 0.314 L 0.149 ES 0.525 worst -0.799 minEq 0.181 dflt 0.0% | M>=50 +1.160 M>=100 +1.930 BTC>=50 +1.448 M-25..-50 -0.382 M<-50 -0.627 ord +0.134 barbell +0.700 beat 55%
+   U              best resolved: (m 1.0 a 0.0 b -0.2 r 0.1) x1.25 -> MSTR 1.25 mNAV -0.25 res 0.12 borrowed 0.45 | metric +0.320 vs conv +0.326 (-0.007) | mean +0.163 U 0.320 L 0.157 ES 0.555 worst -0.797 minEq 0.193 dflt 0.0% | M>=50 +1.163 M>=100 +1.932 BTC>=50 +1.414 M-25..-50 -0.419 M<-50 -0.664 ord +0.154 barbell +0.667 beat 51%
+
+[worst>=-90%] conventional max k = 1.35: mean +0.179 U 0.367 L 0.188 ES 0.666 worst -0.895 minEq 0.044 dflt 0.0% | M>=50 +1.313 M>=100 +2.172 BTC>=50 +1.551 | M-25..-50 -0.512 M<-50 -0.790 | ord +0.196 barbell +0.714 | resolved candidates 1583
+   J1 rally M>=50 best resolved: (m 1.1 a 0.0 b -0.1 r 0.1) x1.25 -> MSTR 1.38 mNAV -0.12 res 0.12 borrowed 0.54 | metric +1.311 vs conv +1.313 (-0.002) | mean +0.181 U 0.364 L 0.183 ES 0.647 worst -0.896 minEq 0.082 dflt 0.0% | M>=50 +1.311 M>=100 +2.171 BTC>=50 +1.568 M-25..-50 -0.494 M<-50 -0.771 ord +0.186 barbell +0.731 beat 55%
+   J1 M>=100      best resolved: (m 1.1 a 0.0 b -0.1 r 0.1) x1.25 -> MSTR 1.38 mNAV -0.12 res 0.12 borrowed 0.54 | metric +2.171 vs conv +2.172 (-0.000) | mean +0.181 U 0.364 L 0.183 ES 0.647 worst -0.896 minEq 0.082 dflt 0.0% | M>=50 +1.311 M>=100 +2.171 BTC>=50 +1.568 M-25..-50 -0.494 M<-50 -0.771 ord +0.186 barbell +0.731 beat 55%
+   J2 BTC>=50     best resolved: (m 1.2 a 0.0 b -0.7 r 0.4) x1.25 -> MSTR 1.50 mNAV -0.88 res 0.50 borrowed 1.27 | metric +1.646 vs conv +1.551 (+0.096) | mean +0.188 U 0.343 L 0.156 ES 0.552 worst -0.898 minEq 0.082 dflt 0.0% | M>=50 +1.276 M>=100 +2.137 BTC>=50 +1.646 M-25..-50 -0.375 M<-50 -0.644 ord +0.122 barbell +0.816 beat 57%
+   J3 M-25..-50   best resolved: (m 0.8 a 0.0 b -1.4 r 0.6) x1.00 -> MSTR 0.80 mNAV -1.40 res 0.60 borrowed 0.84 | metric +0.006 vs conv -0.512 (+0.518) | mean +0.087 U 0.181 L 0.094 ES 0.350 worst -0.882 minEq 0.118 dflt 0.0% | M>=50 +0.475 M>=100 +0.821 BTC>=50 +0.784 M-25..-50 +0.006 M<-50 -0.095 ord -0.035 barbell +0.449 beat 44%
+   J3 M<-50       best resolved: (m 0.8 a 0.0 b -1.4 r 0.6) x1.00 -> MSTR 0.80 mNAV -1.40 res 0.60 borrowed 0.84 | metric -0.095 vs conv -0.790 (+0.695) | mean +0.087 U 0.181 L 0.094 ES 0.350 worst -0.882 minEq 0.118 dflt 0.0% | M>=50 +0.475 M>=100 +0.821 BTC>=50 +0.784 M-25..-50 +0.006 M<-50 -0.095 ord -0.035 barbell +0.449 beat 44%
+   J4 barbell     best resolved: (m 1.5 a 0.0 b -1.3 r 1.0) x1.00 -> MSTR 1.50 mNAV -1.30 res 1.00 borrowed 1.91 | metric +0.827 vs conv +0.714 (+0.112) | mean +0.181 U 0.325 L 0.144 ES 0.505 worst -0.894 minEq 0.049 dflt 0.0% | M>=50 +1.186 M>=100 +1.993 BTC>=50 +1.604 M-25..-50 -0.282 M<-50 -0.531 ord +0.074 barbell +0.827 beat 56%
+   mean           best resolved: (m 1.2 a 0.0 b -0.7 r 0.4) x1.25 -> MSTR 1.50 mNAV -0.88 res 0.50 borrowed 1.27 | metric +0.188 vs conv +0.179 (+0.008) | mean +0.188 U 0.343 L 0.156 ES 0.552 worst -0.898 minEq 0.082 dflt 0.0% | M>=50 +1.276 M>=100 +2.137 BTC>=50 +1.646 M-25..-50 -0.375 M<-50 -0.644 ord +0.122 barbell +0.816 beat 57%
+   U              best resolved: (m 1.1 a 0.0 b -0.1 r 0.1) x1.25 -> MSTR 1.38 mNAV -0.12 res 0.12 borrowed 0.54 | metric +0.364 vs conv +0.367 (-0.004) | mean +0.181 U 0.364 L 0.183 ES 0.647 worst -0.896 minEq 0.082 dflt 0.0% | M>=50 +1.311 M>=100 +2.171 BTC>=50 +1.568 M-25..-50 -0.494 M<-50 -0.771 ord +0.186 barbell +0.731 beat 55%
+
+[minEq>=0.25] conventional max k = 1.05: mean +0.139 U 0.286 L 0.146 ES 0.518 worst -0.696 minEq 0.257 dflt 0.0% | M>=50 +1.021 M>=100 +1.689 BTC>=50 +1.206 | M-25..-50 -0.398 M<-50 -0.614 | ord +0.153 barbell +0.555 | resolved candidates 571
+   J1 rally M>=50 best resolved: (m 0.9 a 0.0 b -0.1 r 0.1) x1.25 -> MSTR 1.12 mNAV -0.12 res 0.12 borrowed 0.29 | metric +1.068 vs conv +1.021 (+0.047) | mean +0.148 U 0.296 L 0.148 ES 0.524 worst -0.730 minEq 0.257 dflt 0.0% | M>=50 +1.068 M>=100 +1.769 BTC>=50 +1.281 M-25..-50 -0.399 M<-50 -0.625 ord +0.150 barbell +0.598 beat 50%
+   J1 M>=100      best resolved: (m 0.9 a 0.0 b -0.1 r 0.1) x1.25 -> MSTR 1.12 mNAV -0.12 res 0.12 borrowed 0.29 | metric +1.769 vs conv +1.689 (+0.080) | mean +0.148 U 0.296 L 0.148 ES 0.524 worst -0.730 minEq 0.257 dflt 0.0% | M>=50 +1.068 M>=100 +1.769 BTC>=50 +1.281 M-25..-50 -0.399 M<-50 -0.625 ord +0.150 barbell +0.598 beat 50%
+   J2 BTC>=50     best resolved: (m 0.8 a 0.0 b -0.4 r 0.2) x1.50 -> MSTR 1.20 mNAV -0.60 res 0.30 borrowed 0.69 | metric +1.325 vs conv +1.206 (+0.119) | mean +0.151 U 0.281 L 0.129 ES 0.458 worst -0.722 minEq 0.257 dflt 0.0% | M>=50 +1.041 M>=100 +1.741 BTC>=50 +1.325 M-25..-50 -0.322 M<-50 -0.542 ord +0.109 barbell +0.650 beat 55%
+   J3 M-25..-50   best resolved: (m 0.8 a 0.0 b -1.2 r 0.6) x1.00 -> MSTR 0.80 mNAV -1.20 res 0.60 borrowed 0.77 | metric -0.038 vs conv -0.398 (+0.360) | mean +0.091 U 0.175 L 0.084 ES 0.307 worst -0.718 minEq 0.273 dflt 0.0% | M>=50 +0.526 M>=100 +0.907 BTC>=50 +0.813 M-25..-50 -0.038 M<-50 -0.148 ord -0.015 barbell +0.453 beat 43%
+   J3 M<-50       best resolved: (m 0.8 a 0.0 b -1.2 r 0.6) x1.00 -> MSTR 0.80 mNAV -1.20 res 0.60 borrowed 0.77 | metric -0.148 vs conv -0.614 (+0.466) | mean +0.091 U 0.175 L 0.084 ES 0.307 worst -0.718 minEq 0.273 dflt 0.0% | M>=50 +0.526 M>=100 +0.907 BTC>=50 +0.813 M-25..-50 -0.038 M<-50 -0.148 ord -0.015 barbell +0.453 beat 43%
+   J4 barbell     best resolved: (m 0.8 a 0.0 b -0.6 r 0.6) x1.50 -> MSTR 1.20 mNAV -0.90 res 0.90 borrowed 1.38 | metric +0.658 vs conv +0.555 (+0.102) | mean +0.147 U 0.265 L 0.118 ES 0.417 worst -0.713 minEq 0.267 dflt 0.0% | M>=50 +0.979 M>=100 +1.640 BTC>=50 +1.296 M-25..-50 -0.256 M<-50 -0.462 ord +0.075 barbell +0.658 beat 53%
+   mean           best resolved: (m 0.8 a 0.0 b -0.4 r 0.2) x1.50 -> MSTR 1.20 mNAV -0.60 res 0.30 borrowed 0.69 | metric +0.151 vs conv +0.139 (+0.012) | mean +0.151 U 0.281 L 0.129 ES 0.458 worst -0.722 minEq 0.257 dflt 0.0% | M>=50 +1.041 M>=100 +1.741 BTC>=50 +1.325 M-25..-50 -0.322 M<-50 -0.542 ord +0.109 barbell +0.650 beat 55%
+   U              best resolved: (m 0.9 a 0.0 b -0.1 r 0.1) x1.25 -> MSTR 1.12 mNAV -0.12 res 0.12 borrowed 0.29 | metric +0.296 vs conv +0.286 (+0.010) | mean +0.148 U 0.296 L 0.148 ES 0.524 worst -0.730 minEq 0.257 dflt 0.0% | M>=50 +1.068 M>=100 +1.769 BTC>=50 +1.281 M-25..-50 -0.399 M<-50 -0.625 ord +0.150 barbell +0.598 beat 50%
+
+[minEq>=0.10] conventional max k = 1.25: mean +0.166 U 0.340 L 0.174 ES 0.617 worst -0.828 minEq 0.115 dflt 0.0% | M>=50 +1.216 M>=100 +2.011 BTC>=50 +1.436 | M-25..-50 -0.474 M<-50 -0.731 | ord +0.182 barbell +0.661 | resolved candidates 1373
+   J1 rally M>=50 best resolved: (m 0.8 a 0.0 b -0.2 r 0.2) x1.75 -> MSTR 1.40 mNAV -0.35 res 0.35 borrowed 0.86 | metric +1.288 vs conv +1.216 (+0.073) | mean +0.181 U 0.353 L 0.172 ES 0.606 worst -0.884 minEq 0.102 dflt 0.0% | M>=50 +1.288 M>=100 +2.139 BTC>=50 +1.576 M-25..-50 -0.453 M<-50 -0.725 ord +0.165 barbell +0.750 beat 51%
+   J1 M>=100      best resolved: (m 0.8 a 0.0 b -0.2 r 0.1) x1.75 -> MSTR 1.40 mNAV -0.35 res 0.18 borrowed 0.68 | metric +2.141 vs conv +2.011 (+0.131) | mean +0.181 U 0.353 L 0.172 ES 0.606 worst -0.884 minEq 0.102 dflt 0.0% | M>=50 +1.288 M>=100 +2.141 BTC>=50 +1.577 M-25..-50 -0.453 M<-50 -0.725 ord +0.165 barbell +0.749 beat 51%
+   J2 BTC>=50     best resolved: (m 0.8 a 0.0 b -0.2 r 0.1) x1.75 -> MSTR 1.40 mNAV -0.35 res 0.18 borrowed 0.68 | metric +1.577 vs conv +1.436 (+0.141) | mean +0.181 U 0.353 L 0.172 ES 0.606 worst -0.884 minEq 0.102 dflt 0.0% | M>=50 +1.288 M>=100 +2.141 BTC>=50 +1.577 M-25..-50 -0.453 M<-50 -0.725 ord +0.165 barbell +0.749 beat 51%
+   J3 M-25..-50   best resolved: (m 0.8 a 0.0 b -1.4 r 0.6) x1.00 -> MSTR 0.80 mNAV -1.40 res 0.60 borrowed 0.84 | metric +0.006 vs conv -0.474 (+0.480) | mean +0.087 U 0.181 L 0.094 ES 0.350 worst -0.882 minEq 0.118 dflt 0.0% | M>=50 +0.475 M>=100 +0.821 BTC>=50 +0.784 M-25..-50 +0.006 M<-50 -0.095 ord -0.035 barbell +0.449 beat 44%
+   J3 M<-50       best resolved: (m 0.8 a 0.0 b -1.4 r 0.6) x1.00 -> MSTR 0.80 mNAV -1.40 res 0.60 borrowed 0.84 | metric -0.095 vs conv -0.731 (+0.637) | mean +0.087 U 0.181 L 0.094 ES 0.350 worst -0.882 minEq 0.118 dflt 0.0% | M>=50 +0.475 M>=100 +0.821 BTC>=50 +0.784 M-25..-50 +0.006 M<-50 -0.095 ord -0.035 barbell +0.449 beat 44%
+   J4 barbell     best resolved: (m 0.8 a 0.0 b -0.7 r 0.4) x1.75 -> MSTR 1.40 mNAV -1.22 res 0.70 borrowed 1.48 | metric +0.773 vs conv +0.661 (+0.111) | mean +0.170 U 0.303 L 0.134 ES 0.467 worst -0.837 minEq 0.109 dflt 0.0% | M>=50 +1.106 M>=100 +1.865 BTC>=50 +1.501 M-25..-50 -0.260 M<-50 -0.492 ord +0.069 barbell +0.773 beat 55%
+   mean           best resolved: (m 0.8 a 0.0 b -0.2 r 0.1) x1.75 -> MSTR 1.40 mNAV -0.35 res 0.18 borrowed 0.68 | metric +0.181 vs conv +0.166 (+0.015) | mean +0.181 U 0.353 L 0.172 ES 0.606 worst -0.884 minEq 0.102 dflt 0.0% | M>=50 +1.288 M>=100 +2.141 BTC>=50 +1.577 M-25..-50 -0.453 M<-50 -0.725 ord +0.165 barbell +0.749 beat 51%
+   U              best resolved: (m 0.9 a 0.0 b -0.1 r 0.1) x1.50 -> MSTR 1.35 mNAV -0.15 res 0.15 borrowed 0.55 | metric +0.355 vs conv +0.340 (+0.015) | mean +0.177 U 0.355 L 0.178 ES 0.629 worst -0.876 minEq 0.108 dflt 0.0% | M>=50 +1.282 M>=100 +2.123 BTC>=50 +1.537 M-25..-50 -0.479 M<-50 -0.750 ord +0.180 barbell +0.718 beat 56%
+
+[no default] conventional max k = 1.40: mean +0.186 U 0.381 L 0.195 ES 0.691 worst -0.928 minEq 0.009 dflt 0.0% | M>=50 +1.362 M>=100 +2.252 BTC>=50 +1.608 | M-25..-50 -0.531 M<-50 -0.819 | ord +0.204 barbell +0.741 | resolved candidates 2115
+   J1 rally M>=50 best resolved: (m 1.0 a 0.0 b -0.1 r 0.1) x1.50 -> MSTR 1.50 mNAV -0.15 res 0.15 borrowed 0.70 | metric +1.428 vs conv +1.362 (+0.066) | mean +0.197 U 0.396 L 0.199 ES 0.703 worst -0.975 minEq 0.005 dflt 0.0% | M>=50 +1.428 M>=100 +2.364 BTC>=50 +1.709 M-25..-50 -0.535 M<-50 -0.837 ord +0.202 barbell +0.797 beat 55%
+   J1 M>=100      best resolved: (m 1.0 a 0.0 b -0.1 r 0.1) x1.50 -> MSTR 1.50 mNAV -0.15 res 0.15 borrowed 0.70 | metric +2.364 vs conv +2.252 (+0.112) | mean +0.197 U 0.396 L 0.199 ES 0.703 worst -0.975 minEq 0.005 dflt 0.0% | M>=50 +1.428 M>=100 +2.364 BTC>=50 +1.709 M-25..-50 -0.535 M<-50 -0.837 ord +0.202 barbell +0.797 beat 55%
+   J2 BTC>=50     best resolved: (m 1.3 a 0.0 b -0.8 r 0.4) x1.25 -> MSTR 1.62 mNAV -1.00 res 0.50 borrowed 1.44 | metric +1.778 vs conv +1.608 (+0.170) | mean +0.203 U 0.369 L 0.167 ES 0.589 worst -0.972 minEq 0.010 dflt 0.0% | M>=50 +1.370 M>=100 +2.298 BTC>=50 +1.778 M-25..-50 -0.395 M<-50 -0.684 ord +0.127 barbell +0.884 beat 54%
+   J3 M-25..-50   best resolved: (m 0.8 a 0.0 b -1.4 r 0.4) x1.00 -> MSTR 0.80 mNAV -1.40 res 0.40 borrowed 0.64 | metric +0.006 vs conv -0.531 (+0.537) | mean +0.082 U 0.175 L 0.093 ES 0.354 worst -0.952 minEq 0.048 dflt 0.0% | M>=50 +0.436 M>=100 +0.715 BTC>=50 +0.733 M-25..-50 +0.006 M<-50 -0.095 ord -0.026 barbell +0.410 beat 44%
+   J3 M<-50       best resolved: (m 0.8 a 0.0 b -1.4 r 0.4) x1.00 -> MSTR 0.80 mNAV -1.40 res 0.40 borrowed 0.64 | metric -0.095 vs conv -0.819 (+0.724) | mean +0.082 U 0.175 L 0.093 ES 0.354 worst -0.952 minEq 0.048 dflt 0.0% | M>=50 +0.436 M>=100 +0.715 BTC>=50 +0.733 M-25..-50 +0.006 M<-50 -0.095 ord -0.026 barbell +0.410 beat 44%
+   J4 barbell     best resolved: (m 1.3 a 0.0 b -1.0 r 0.6) x1.25 -> MSTR 1.62 mNAV -1.25 res 0.75 borrowed 1.77 | metric +0.892 vs conv +0.741 (+0.151) | mean +0.199 U 0.358 L 0.159 ES 0.559 worst -0.965 minEq 0.002 dflt 0.0% | M>=50 +1.319 M>=100 +2.216 BTC>=50 +1.756 M-25..-50 -0.340 M<-50 -0.617 ord +0.098 barbell +0.892 beat 59%
+   mean           best resolved: (m 1.3 a 0.0 b -0.8 r 0.4) x1.25 -> MSTR 1.62 mNAV -1.00 res 0.50 borrowed 1.44 | metric +0.203 vs conv +0.186 (+0.017) | mean +0.203 U 0.369 L 0.167 ES 0.589 worst -0.972 minEq 0.010 dflt 0.0% | M>=50 +1.370 M>=100 +2.298 BTC>=50 +1.778 M-25..-50 -0.395 M<-50 -0.684 ord +0.127 barbell +0.884 beat 54%
+   U              best resolved: (m 1.0 a 0.0 b -0.1 r 0.1) x1.50 -> MSTR 1.50 mNAV -0.15 res 0.15 borrowed 0.70 | metric +0.396 vs conv +0.381 (+0.015) | mean +0.197 U 0.396 L 0.199 ES 0.703 worst -0.975 minEq 0.005 dflt 0.0% | M>=50 +1.428 M>=100 +2.364 BTC>=50 +1.709 M-25..-50 -0.535 M<-50 -0.837 ord +0.202 barbell +0.797 beat 55%
+
+[defaults<=1%] conventional max k = 1.45: mean +0.192 U 0.394 L 0.202 ES 0.718 worst -1.000 minEq -0.027 dflt 0.6% | M>=50 +1.410 M>=100 +2.332 BTC>=50 +1.665 | M-25..-50 -0.550 M<-50 -0.854 | ord +0.211 barbell +0.765 | resolved candidates 2566
+   J1 rally M>=50 best resolved: (m 0.8 a 0.0 b -0.2 r 0.2) x2.00 -> MSTR 1.60 mNAV -0.40 res 0.40 borrowed 1.12 | metric +1.472 vs conv +1.410 (+0.062) | mean +0.207 U 0.403 L 0.196 ES 0.693 worst -1.000 minEq -0.026 dflt 0.8% | M>=50 +1.472 M>=100 +2.445 BTC>=50 +1.801 M-25..-50 -0.518 M<-50 -0.830 ord +0.188 barbell +0.856 beat 55%
+   J1 M>=100      best resolved: (m 0.8 a 0.0 b -0.2 r 0.1) x2.00 -> MSTR 1.60 mNAV -0.40 res 0.20 borrowed 0.93 | metric +2.447 vs conv +2.332 (+0.115) | mean +0.207 U 0.403 L 0.196 ES 0.693 worst -1.000 minEq -0.026 dflt 0.8% | M>=50 +1.472 M>=100 +2.447 BTC>=50 +1.802 M-25..-50 -0.518 M<-50 -0.830 ord +0.189 barbell +0.856 beat 55%
+   J2 BTC>=50     best resolved: (m 1.7 a 0.0 b -1.1 r 0.6) x1.00 -> MSTR 1.70 mNAV -1.10 res 0.60 borrowed 1.64 | metric +1.857 vs conv +1.665 (+0.192) | mean +0.211 U 0.384 L 0.173 ES 0.612 worst -1.000 minEq 0.000 dflt 0.8% | M>=50 +1.424 M>=100 +2.389 BTC>=50 +1.857 M-25..-50 -0.402 M<-50 -0.701 ord +0.126 barbell +0.927 beat 54%
+   J3 M-25..-50   best resolved: (m 0.8 a 0.0 b -1.4 r 0.2) x1.00 -> MSTR 0.80 mNAV -1.40 res 0.20 borrowed 0.44 | metric +0.010 vs conv -0.550 (+0.559) | mean +0.073 U 0.165 L 0.092 ES 0.361 worst -1.000 minEq 0.000 dflt 0.5% | M>=50 +0.369 M>=100 +0.551 BTC>=50 +0.651 M-25..-50 +0.010 M<-50 -0.094 ord -0.014 barbell +0.346 beat 45%
+   J3 M<-50       best resolved: (m 0.8 a 0.0 b -1.4 r 0.2) x1.00 -> MSTR 0.80 mNAV -1.40 res 0.20 borrowed 0.44 | metric -0.094 vs conv -0.854 (+0.760) | mean +0.073 U 0.165 L 0.092 ES 0.361 worst -1.000 minEq 0.000 dflt 0.5% | M>=50 +0.369 M>=100 +0.551 BTC>=50 +0.651 M-25..-50 +0.010 M<-50 -0.094 ord -0.014 barbell +0.346 beat 45%
+   J4 barbell     best resolved: (m 1.7 a 0.0 b -1.3 r 1.0) x1.00 -> MSTR 1.70 mNAV -1.30 res 1.00 borrowed 2.11 | metric +0.932 vs conv +0.765 (+0.166) | mean +0.207 U 0.374 L 0.168 ES 0.591 worst -1.000 minEq 0.000 dflt 0.8% | M>=50 +1.381 M>=100 +2.315 BTC>=50 +1.834 M-25..-50 -0.359 M<-50 -0.647 ord +0.103 barbell +0.932 beat 58%
+   mean           best resolved: (m 1.7 a 0.0 b -1.1 r 0.6) x1.00 -> MSTR 1.70 mNAV -1.10 res 0.60 borrowed 1.64 | metric +0.211 vs conv +0.192 (+0.019) | mean +0.211 U 0.384 L 0.173 ES 0.612 worst -1.000 minEq 0.000 dflt 0.8% | M>=50 +1.424 M>=100 +2.389 BTC>=50 +1.857 M-25..-50 -0.402 M<-50 -0.701 ord +0.126 barbell +0.927 beat 54%
+   U              best resolved: (m 0.8 a 0.0 b -0.2 r 0.1) x2.00 -> MSTR 1.60 mNAV -0.40 res 0.20 borrowed 0.93 | metric +0.403 vs conv +0.394 (+0.009) | mean +0.207 U 0.403 L 0.196 ES 0.693 worst -1.000 minEq -0.026 dflt 0.8% | M>=50 +1.472 M>=100 +2.447 BTC>=50 +1.802 M-25..-50 -0.518 M<-50 -0.830 ord +0.189 barbell +0.856 beat 55%
+done 6s

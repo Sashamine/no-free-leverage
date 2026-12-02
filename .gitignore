@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+# Omitted third-party vendor market-data inputs (supply with your own licenses):
+data/gate1_historical_state_v2_canonical.csv
+dyn/lambda_causal_v2.json
+opt/dvol_daily.json

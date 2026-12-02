@@ -1,0 +1,30 @@
+{
+ "market_data_inputs": {
+  "dyn/lambda_causal_v2.json": {
+   "sha256": "74a653ce1b027ea4c11ded7174a44d274a69a117c29f50c81382d99358194670",
+   "bytes": 401129
+  },
+  "data/gate1_historical_state_v2_canonical.csv": {
+   "sha256": "f30faa6728926e62011f9bbb0209d862b8bedbd0bf70c83438f05571f003239e",
+   "bytes": 1053858
+  },
+  "opt/dvol_daily.json": {
+   "sha256": "c1c1707496d4a48b0a69d2116669bee27159023628484a33b3353e0e893441bb",
+   "bytes": 41974
+  }
+ },
+ "large_outputs_not_included": {
+  "dyn/daily_frontier.json": {
+   "sha256": "92b02730a80d73b61360d410c2cd774cadf3e80a177a5dfdd75092d395e1d91e",
+   "bytes": 32243384
+  },
+  "dyn/carry_frontier.json": {
+   "sha256": "aaf857509f9a584660742efa051aae5b8e1a47db373d2fd90bb45a51d2a58ee5",
+   "bytes": 2000176
+  },
+  "dyn/lev_jobs_rows.json": {
+   "sha256": "45ccc53bcbcca0691eeaa274e7a1709c6e217fadb5f27b23497c2caa663fd8da",
+   "bytes": 14262773
+  }
+ }
+}
